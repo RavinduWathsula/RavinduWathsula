@@ -1,35 +1,26 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00C6FF,9D4EDD&height=200&section=header&text=Ravindu%20Wathsula&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Undergraduate%20|%20Software%20Developer%20|%20AI%20Enthusiast&descAlignY=58&descAlign=50" alt="Header" />
+  <img src="./assets/hero-banner.svg" alt="Ravindu Wathsula - Computer Science Undergraduate &amp; Software Developer" width="98%" />
 </div>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&height=50&lines=Building+intelligent+software;Developing+full-stack+applications;Creating+mobile+experiences;Exploring+Artificial+Intelligence;Turning+ideas+into+real-world+software" alt="Typing SVG" />
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/ravindu-wathsula-75265333a"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=00C6FF&borderColor=00C6FF" alt="LinkedIn"/></a>
-  <a href="https://github.com/RavinduWathsula"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=00C6FF&borderColor=00C6FF" alt="GitHub"/></a>
-  <a href="mailto:rvwathsula@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=00C6FF&borderColor=00C6FF" alt="Email"/></a>
+  <a href="https://portfolio3d-ecru-rho.vercel.app"><img src="https://img.shields.io/badge/Live_Portfolio-3D_WebGL-0B1120?style=for-the-badge&logo=vercel&logoColor=00F5D4&labelColor=0F172A" alt="Live 3D Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/ravindu-wathsula-75265333a"><img src="https://img.shields.io/badge/in-LinkedIn-0B1120?style=for-the-badge&labelColor=0077B5" alt="LinkedIn"/></a>
+  <a href="https://github.com/RavinduWathsula"><img src="https://img.shields.io/badge/GitHub-RavinduWathsula-0B1120?style=for-the-badge&logo=github&logoColor=00C6FF&labelColor=0F172A" alt="GitHub"/></a>
+  <a href="mailto:rvwathsula@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-0B1120?style=for-the-badge&logo=gmail&logoColor=9D4EDD&labelColor=0F172A" alt="Email"/></a>
+  <a href="https://github.com/RavinduWathsula"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FRavinduWathsula&label=VIEWS&countColor=%2300C6FF&labelColor=%230F172A&style=for-the-badge" alt="Profile Views" /></a>
 </p>
 
-<a href="https://github.com/RavinduWathsula">
-  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FRavinduWathsula&label=PROFILE%20VIEWS&countColor=%2300C6FF&labelColor=%23111111&style=for-the-badge" alt="Profile Views" />
-</a>
-
-<br>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 </div>
 
 ### 👨‍💻 About Me
 
-Hi there! 👋 I'm a **Computer Science Undergraduate** at *General Sir John Kotelawala Defence University*. I enjoy building clean, scalable software and exploring new technologies.
-
-*   💻 **Focus:** Full-stack Web & Mobile App Development
-*   🧠 **Interests:** Artificial Intelligence & Machine Learning
-*   🚀 **Goal:** Looking for exciting opportunities to collaborate, learn, and grow.
-
-*Debugging the universe, one line of code at a time.* ✨
+<p align="center">
+  <img src="./assets/about-me.svg" alt="About Ravindu Wathsula - Engineering Identity and Core Pillars" width="98%" />
+</p>
 
 ---
 
@@ -151,9 +142,10 @@ Hi there! 👋 I'm a **Computer Science Undergraduate** at *General Sir John Kot
 ### 📇 Contact
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ravindu-wathsula-75265333a"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=00C6FF&borderColor=00C6FF" alt="LinkedIn"/></a>
-  <a href="https://github.com/RavinduWathsula"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=00C6FF&borderColor=00C6FF" alt="GitHub"/></a>
-  <a href="mailto:rvwathsula@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=00C6FF&borderColor=00C6FF" alt="Email"/></a>
+  <a href="https://portfolio3d-ecru-rho.vercel.app"><img src="https://img.shields.io/badge/Live_Portfolio-3D_WebGL-0B1120?style=for-the-badge&logo=vercel&logoColor=00F5D4&labelColor=0F172A" alt="Live 3D Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/ravindu-wathsula-75265333a"><img src="https://img.shields.io/badge/in-LinkedIn-0B1120?style=for-the-badge&labelColor=0077B5" alt="LinkedIn"/></a>
+  <a href="https://github.com/RavinduWathsula"><img src="https://img.shields.io/badge/GitHub-RavinduWathsula-0B1120?style=for-the-badge&logo=github&logoColor=00C6FF&labelColor=0F172A" alt="GitHub"/></a>
+  <a href="mailto:rvwathsula@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-0B1120?style=for-the-badge&logo=gmail&logoColor=9D4EDD&labelColor=0F172A" alt="Email"/></a>
 </p>
 
 <br>

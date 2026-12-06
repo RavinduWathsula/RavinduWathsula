@@ -10,6 +10,10 @@ on:
     paths-ignore:
       - "assets/**"
 
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
@@ -38,5 +42,6 @@ jobs:
           git add assets/*.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh profile SVG cards [skip ci]"
+            git pull --rebase origin main
             git push
           fi

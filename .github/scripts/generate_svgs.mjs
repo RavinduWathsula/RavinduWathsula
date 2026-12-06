@@ -261,6 +261,193 @@ function renderIcon(type, accent) {
   }
 }
 
+function generateHeroBanner({ user, contributions }) {
+  const totalContrib = contributions.totalContributions;
+  const repoCount = user.public_repos;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Ravindu Wathsula - Computer Science Undergraduate and Software Developer">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="heroTitleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#00C6FF"/>
+    </linearGradient>
+    <linearGradient id="heroBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C6FF"/>
+      <stop offset="50%" stop-color="#9D4EDD"/>
+      <stop offset="100%" stop-color="#00F5D4"/>
+    </linearGradient>
+    <radialGradient id="nebulaCyan" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#00C6FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00C6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaViolet" cx="85%" cy="78%" r="52%">
+      <stop offset="0%" stop-color="#9D4EDD" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#9D4EDD" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cyberGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <style>
+    .pulse { animation: pulseGlow 2.4s ease-in-out infinite; }
+    .tag1 { animation: cycle1 12s infinite; }
+    .tag2 { animation: cycle2 12s infinite; }
+    .tag3 { animation: cycle3 12s infinite; }
+    @keyframes pulseGlow { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes cycle1 {
+      0%, 28% { opacity: 1; transform: translateY(0); }
+      33%, 95% { opacity: 0; transform: translateY(4px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cycle2 {
+      0%, 31% { opacity: 0; transform: translateY(4px); }
+      36%, 61% { opacity: 1; transform: translateY(0); }
+      66%, 100% { opacity: 0; transform: translateY(4px); }
+    }
+    @keyframes cycle3 {
+      0%, 64% { opacity: 0; transform: translateY(4px); }
+      69%, 94% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(4px); }
+    }
+  </style>
+
+  <!-- Canvas -->
+  <rect x="1" y="1" width="998" height="248" rx="16" fill="url(#heroBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="998" height="248" rx="16" fill="url(#cyberGrid)"/>
+  <rect x="1" y="1" width="998" height="248" rx="16" fill="url(#nebulaCyan)"/>
+  <rect x="1" y="1" width="998" height="248" rx="16" fill="url(#nebulaViolet)"/>
+  <rect x="36" y="1" width="280" height="3" rx="1.5" fill="url(#heroBar)"/>
+
+  <!-- Status Pill -->
+  <g transform="translate(38, 28)">
+    <rect width="268" height="24" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <circle class="pulse" cx="15" cy="12" r="3.8" fill="#10B981"/>
+    <text x="26" y="15.5" fill="#CBD5E1" font-family="'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.4">OPEN TO COLLABORATE · KDU CS</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="38" y="106" fill="url(#heroTitleGrad)" font-family="'Segoe UI', Ubuntu, -apple-system, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.6">Ravindu Wathsula</text>
+  <text x="40" y="136" fill="#94A3B8" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="15.5" font-weight="500">Computer Science Undergraduate  ·  Full-Stack &amp; Mobile Developer  ·  AI Enthusiast</text>
+
+  <!-- Animated Rotating Prompt Bar -->
+  <g transform="translate(38, 160)">
+    <rect width="540" height="34" rx="9" fill="#0F172A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="14" y="21.5" fill="#9D4EDD" font-family="'Fira Code', Consolas, monospace" font-size="13" font-weight="700">❯</text>
+    <text class="tag1" x="30" y="21.5" fill="#00C6FF" font-family="'Fira Code', Consolas, monospace" font-size="12.5" font-weight="600">Building intelligent software &amp; scalable web platforms</text>
+    <text class="tag2" x="30" y="21.5" fill="#00F5D4" font-family="'Fira Code', Consolas, monospace" font-size="12.5" font-weight="600">Crafting interactive 3D WebGL &amp; cross-platform mobile apps</text>
+    <text class="tag3" x="30" y="21.5" fill="#C084FC" font-family="'Fira Code', Consolas, monospace" font-size="12.5" font-weight="600">Exploring AI, Machine Learning &amp; modern system design</text>
+  </g>
+
+  <!-- Footer Tagline -->
+  <text x="40" y="220" fill="#64748B" font-family="'Fira Code', Consolas, monospace" font-size="11">✨ Debugging the universe, one line of code at a time.</text>
+
+  <!-- Right Side: Live Developer Card -->
+  <g transform="translate(650, 34)">
+    <rect width="312" height="182" rx="14" fill="#0B1120" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.3"/>
+    <rect x="0" y="0" width="312" height="30" rx="14" fill="#0F172A"/>
+    <rect x="0" y="16" width="312" height="14" fill="#0F172A"/>
+    <line x1="0" y1="30" x2="312" y2="30" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4.5" fill="#EF4444"/>
+    <circle cx="33" cy="15" r="4.5" fill="#F59E0B"/>
+    <circle cx="48" cy="15" r="4.5" fill="#10B981"/>
+    <text x="156" y="19" text-anchor="middle" fill="#64748B" font-family="'Fira Code', Consolas, monospace" font-size="10.5">profile.telemetry</text>
+
+    <text x="18" y="54" fill="#9D4EDD" font-family="'Fira Code', Consolas, monospace" font-size="11.5">const</text>
+    <text x="58" y="54" fill="#F8FAFC" font-family="'Fira Code', Consolas, monospace" font-size="11.5">ravindu = {</text>
+    <text x="30" y="75" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">role:</text>
+    <text x="72" y="75" fill="#00C6FF" font-family="'Fira Code', Consolas, monospace" font-size="11">"CS Undergrad"</text>
+    <text x="30" y="95" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">focus:</text>
+    <text x="78" y="95" fill="#00F5D4" font-family="'Fira Code', Consolas, monospace" font-size="11">["Web", "Mobile", "AI"]</text>
+    <text x="30" y="115" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">repos:</text>
+    <text x="78" y="115" fill="#FBBF24" font-family="'Fira Code', Consolas, monospace" font-size="11">${repoCount} public</text>
+    <text x="30" y="135" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">commits1Y:</text>
+    <text x="106" y="135" fill="#34D399" font-family="'Fira Code', Consolas, monospace" font-size="11">${totalContrib} shipped</text>
+    <text x="18" y="156" fill="#F8FAFC" font-family="'Fira Code', Consolas, monospace" font-size="11.5">};</text>
+  </g>
+</svg>`;
+}
+
+function generateAboutCard() {
+  const pillars = [
+    {
+      title: 'Full-Stack &amp; 3D Web',
+      desc: 'React, Node.js, Express, PHP &amp; Three.js',
+      accent: '#00C6FF',
+      badge: 'WEB',
+    },
+    {
+      title: 'Mobile Engineering',
+      desc: 'Flutter, Dart &amp; responsive mobile UX',
+      accent: '#9D4EDD',
+      badge: 'APP',
+    },
+    {
+      title: 'AI &amp; Core Systems',
+      desc: 'Machine Learning, DSA &amp; Cloud Foundations',
+      accent: '#00F5D4',
+      badge: 'AI',
+    },
+  ];
+
+  const pillarNodes = pillars
+    .map((p, i) => {
+      const y = 52 + i * 56;
+      return `
+      <g transform="translate(524, ${y})">
+        <rect width="448" height="46" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+        <rect x="0" y="10" width="3" height="26" rx="1.5" fill="${p.accent}"/>
+        <rect x="16" y="12" width="42" height="22" rx="6" fill="#0B1120" stroke="${p.accent}" stroke-opacity="0.5" stroke-width="1"/>
+        <text x="37" y="26.5" text-anchor="middle" fill="${p.accent}" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="700">${p.badge}</text>
+        <text x="72" y="21" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="700">${p.title}</text>
+        <text x="72" y="37" fill="#94A3B8" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11">${p.desc}</text>
+      </g>`;
+    })
+    .join('');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" role="img" aria-label="About Ravindu Wathsula">
+  <defs>
+    <linearGradient id="aboutBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="aboutTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C6FF"/>
+      <stop offset="100%" stop-color="#9D4EDD"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="230" rx="14" fill="url(#aboutBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="28" y="1" width="180" height="3" rx="1.5" fill="url(#aboutTop)"/>
+
+  <!-- Left Panel: Developer Profile Narrative -->
+  <text x="28" y="34" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="15.5" font-weight="700">About Me · Engineering Identity</text>
+  <text x="28" y="52" fill="#64748B" font-family="'Fira Code', Consolas, monospace" font-size="10.5">General Sir John Kotelawala Defence University (KDU)</text>
+
+  <rect x="28" y="68" width="464" height="138" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="46" y="94" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13">Hi! I&apos;m a <tspan fill="#00C6FF" font-weight="700">Computer Science Undergraduate</tspan> building clean,</text>
+  <text x="46" y="114" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13">scalable full-stack web &amp; mobile products that solve real</text>
+  <text x="46" y="134" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13">operational problems with thoughtful UI craft.</text>
+
+  <line x1="46" y1="152" x2="474" y2="152" stroke="#1E293B" stroke-width="1"/>
+  <text x="46" y="175" fill="#9D4EDD" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="600">GOAL</text>
+  <text x="90" y="175" fill="#94A3B8" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11.5">Collaborate on impactful software, AI &amp; product teams.</text>
+  <text x="46" y="194" fill="#00F5D4" font-family="'Fira Code', Consolas, monospace" font-size="10.5">STATUS: Ready for internships, open-source &amp; freelance builds</text>
+
+  <!-- Divider -->
+  <line x1="508" y1="22" x2="508" y2="210" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Right Panel: Core Pillars -->
+  <text x="524" y="34" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="15.5" font-weight="700">Core Engineering Pillars</text>
+  ${pillarNodes}
+</svg>`;
+}
+
 function generateProjectCard(proj, repoInfo) {
   const stars = repoInfo?.stargazers_count ?? 0;
   const forks = repoInfo?.forks_count ?? 0;
@@ -609,6 +796,18 @@ async function main() {
   const totalStars = ownRepos.reduce((s, r) => s + (r.stargazers_count || 0), 0);
   const totalForks = ownRepos.reduce((s, r) => s + (r.forks_count || 0), 0);
 
+  // 0. Hero Banner & About Me Cards
+  fs.writeFileSync(
+    path.join(OUT_DIR, 'hero-banner.svg'),
+    generateHeroBanner({ user, contributions }),
+    'utf8',
+  );
+  fs.writeFileSync(
+    path.join(OUT_DIR, 'about-me.svg'),
+    generateAboutCard(),
+    'utf8',
+  );
+
   // 1. Featured Project Cards
   for (const proj of FEATURED_PROJECTS) {
     const svg = generateProjectCard(proj, repoByName.get(proj.repo));
@@ -647,7 +846,7 @@ async function main() {
     'utf8',
   );
 
-  console.log(`Generated ${FEATURED_PROJECTS.length + 3} SVG cards in ${OUT_DIR}`);
+  console.log(`Generated ${FEATURED_PROJECTS.length + 5} SVG cards in ${OUT_DIR}`);
 }
 
 main().catch((err) => {
