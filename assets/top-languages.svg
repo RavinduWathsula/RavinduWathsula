@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="215" viewBox="0 0 495 215" role="img" aria-label="Language DNA">
+  <defs>
+    <linearGradient id="langBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="langTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9D4EDD"/>
+      <stop offset="100%" stop-color="#00C6FF"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="22" y="66" width="451" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="493" height="213" rx="14" fill="url(#langBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="22" y="1" width="140" height="3" rx="1.5" fill="url(#langTop)"/>
+
+  <text x="22" y="34" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="15" font-weight="700">Language DNA</text>
+  <text x="22" y="49" fill="#64748B" font-family="'Fira Code', Consolas, monospace" font-size="10.5">Distribution across source repositories</text>
+
+  <g transform="translate(365, 18)">
+    <rect width="108" height="22" rx="11" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="54" y="14.5" text-anchor="middle" fill="#00C6FF" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.5">15 LANGUAGES</text>
+  </g>
+
+  <rect x="22" y="66" width="451" height="12" rx="6" fill="#0F172A"/>
+  <g clip-path="url(#barClip)">
+    <rect x="22.0" y="66" width="236.8" height="12" fill="#F7DF1E"/><rect x="258.8" y="66" width="101.5" height="12" fill="#3178C6"/><rect x="360.3" y="66" width="64.0" height="12" fill="#00B4AB"/><rect x="424.3" y="66" width="14.4" height="12" fill="#E34F26"/><rect x="438.7" y="66" width="13.1" height="12" fill="#563D7C"/><rect x="451.8" y="66" width="10.4" height="12" fill="#3572A5"/><rect x="462.2" y="66" width="6.3" height="12" fill="#777BB4"/><rect x="468.5" y="66" width="4.5" height="12" fill="#64748B"/>
+  </g>
+
+  
+      <g transform="translate(22, 96)">
+        <circle cx="5" cy="7" r="4.5" fill="#F7DF1E"/>
+        <text x="16" y="11" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11.5" font-weight="600">JavaScript</text>
+        <rect x="102" y="4" width="68" height="6" rx="3" fill="#0F172A"/>
+        <rect x="102" y="4" width="36" height="6" rx="3" fill="#F7DF1E"/>
+        <text x="220" y="11" text-anchor="end" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">52.5%</text>
+      </g>
+      <g transform="translate(254, 96)">
+        <circle cx="5" cy="7" r="4.5" fill="#3178C6"/>
+        <text x="16" y="11" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11.5" font-weight="600">TypeScript</text>
+        <rect x="102" y="4" width="68" height="6" rx="3" fill="#0F172A"/>
+        <rect x="102" y="4" width="15" height="6" rx="3" fill="#3178C6"/>
+        <text x="220" y="11" text-anchor="end" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">22.5%</text>
+      </g>
+      <g transform="translate(22, 124)">
+        <circle cx="5" cy="7" r="4.5" fill="#00B4AB"/>
+        <text x="16" y="11" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11.5" font-weight="600">Dart</text>
+        <rect x="102" y="4" width="68" height="6" rx="3" fill="#0F172A"/>
+        <rect x="102" y="4" width="10" height="6" rx="3" fill="#00B4AB"/>
+        <text x="220" y="11" text-anchor="end" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">14.2%</text>
+      </g>
+      <g transform="translate(254, 124)">
+        <circle cx="5" cy="7" r="4.5" fill="#E34F26"/>
+        <text x="16" y="11" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11.5" font-weight="600">HTML</text>
+        <rect x="102" y="4" width="68" height="6" rx="3" fill="#0F172A"/>
+        <rect x="102" y="4" width="4" height="6" rx="3" fill="#E34F26"/>
+        <text x="220" y="11" text-anchor="end" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">3.2%</text>
+      </g>
+      <g transform="translate(22, 152)">
+        <circle cx="5" cy="7" r="4.5" fill="#563D7C"/>
+        <text x="16" y="11" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11.5" font-weight="600">CSS</text>
+        <rect x="102" y="4" width="68" height="6" rx="3" fill="#0F172A"/>
+        <rect x="102" y="4" width="4" height="6" rx="3" fill="#563D7C"/>
+        <text x="220" y="11" text-anchor="end" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">2.9%</text>
+      </g>
+      <g transform="translate(254, 152)">
+        <circle cx="5" cy="7" r="4.5" fill="#3572A5"/>
+        <text x="16" y="11" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11.5" font-weight="600">Python</text>
+        <rect x="102" y="4" width="68" height="6" rx="3" fill="#0F172A"/>
+        <rect x="102" y="4" width="4" height="6" rx="3" fill="#3572A5"/>
+        <text x="220" y="11" text-anchor="end" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">2.3%</text>
+      </g>
+      <g transform="translate(22, 180)">
+        <circle cx="5" cy="7" r="4.5" fill="#777BB4"/>
+        <text x="16" y="11" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11.5" font-weight="600">PHP</text>
+        <rect x="102" y="4" width="68" height="6" rx="3" fill="#0F172A"/>
+        <rect x="102" y="4" width="4" height="6" rx="3" fill="#777BB4"/>
+        <text x="220" y="11" text-anchor="end" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">1.4%</text>
+      </g>
+      <g transform="translate(254, 180)">
+        <circle cx="5" cy="7" r="4.5" fill="#64748B"/>
+        <text x="16" y="11" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11.5" font-weight="600">Other</text>
+        <rect x="102" y="4" width="68" height="6" rx="3" fill="#0F172A"/>
+        <rect x="102" y="4" width="4" height="6" rx="3" fill="#64748B"/>
+        <text x="220" y="11" text-anchor="end" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">1.0%</text>
+      </g>
+</svg>

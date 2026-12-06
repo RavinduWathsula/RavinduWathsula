@@ -83,19 +83,23 @@ Hi there! 👋 I'm a **Computer Science Undergraduate** at *General Sir John Kot
 
 <p align="center">
   <a href="https://github.com/RavinduWathsula/Hostel-Management-System">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=RavinduWathsula&repo=Hostel-Management-System&theme=transparent&hide_border=true&title_color=00C6FF&text_color=ffffff&icon_color=9D4EDD&bg_color=111111&cache_seconds=1800" alt="Hostel Management System" width="48%" />
+    <img src="./assets/project-hostel.svg" alt="AEGIS - Hostel Management System" width="48%" />
   </a>
   <a href="https://github.com/RavinduWathsula/onlinestore">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=RavinduWathsula&repo=onlinestore&theme=transparent&hide_border=true&title_color=00C6FF&text_color=ffffff&icon_color=9D4EDD&bg_color=111111&cache_seconds=1800" alt="Online Store" width="48%" />
+    <img src="./assets/project-onlinestore.svg" alt="NeoCart - Online Store" width="48%" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/RavinduWathsula/portfolio3d">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=RavinduWathsula&repo=portfolio3d&theme=transparent&hide_border=true&title_color=00C6FF&text_color=ffffff&icon_color=9D4EDD&bg_color=111111&cache_seconds=1800" alt="Portfolio 3D" width="48%" />
+    <img src="./assets/project-portfolio3d.svg" alt="Portfolio 3D - WebGL Experience" width="48%" />
   </a>
   <a href="https://github.com/RavinduWathsula/my-portfolio">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=RavinduWathsula&repo=my-portfolio&theme=transparent&hide_border=true&title_color=00C6FF&text_color=ffffff&icon_color=9D4EDD&bg_color=111111&cache_seconds=1800" alt="My Portfolio" width="48%" />
+    <img src="./assets/project-portfolio.svg" alt="Developer Portfolio" width="48%" />
   </a>
+</p>
+<p align="center">
+  <a href="https://portfolio3d-ecru-rho.vercel.app"><img src="https://img.shields.io/badge/Live_3D_Portfolio-0B1120?style=for-the-badge&logo=vercel&logoColor=00F5D4" alt="Live 3D Portfolio"/></a>
+  <a href="https://github.com/RavinduWathsula?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-0B1120?style=for-the-badge&logo=github&logoColor=00C6FF" alt="All Repositories"/></a>
 </p>
 
 ---
@@ -103,21 +107,17 @@ Hi there! 👋 I'm a **Computer Science Undergraduate** at *General Sir John Kot
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=RavinduWathsula&show_icons=true&theme=transparent&hide_border=true&count_private=true&title_color=00C6FF&text_color=ffffff&icon_color=9D4EDD&bg_color=111111&cache_seconds=1800" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RavinduWathsula&theme=transparent&hide_border=true&title_color=00C6FF&text_color=ffffff&icon_color=9D4EDD&background=111111&stroke=00C6FF&ring=9D4EDD&cache_seconds=1800" alt="GitHub Streak" width="48%" />
+  <img src="./assets/github-stats.svg" alt="GitHub Developer Telemetry" width="48%" />
+  <img src="./assets/top-languages.svg" alt="Top Languages DNA" width="48%" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=RavinduWathsula&theme=transparent&hide_border=true&layout=compact&langs_count=8&title_color=00C6FF&text_color=ffffff&bg_color=111111&cache_seconds=1800" alt="Top Languages" width="60%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RavinduWathsula&hide_border=false&border=1E293B&border_radius=14&title_color=00C6FF&text_color=CBD5E1&icon_color=9D4EDD&background=0B1120&stroke=1E293B&ring=9D4EDD&fire=00C6FF&currStreakNum=F8FAFC&sideNums=00C6FF&currStreakLabel=00C6FF&sideLabels=94A3B8&dates=64748B&cache_seconds=1800" alt="GitHub Streak" width="58%" />
 </p>
 
 ### 📡 Activity Overview
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RavinduWathsula/RavinduWathsula/output/github-metrics.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RavinduWathsula/RavinduWathsula/output/github-metrics.svg">
-    <img alt="GitHub Metrics Activity Overview" src="https://raw.githubusercontent.com/RavinduWathsula/RavinduWathsula/output/github-metrics.svg">
-  </picture>
+  <img src="./assets/activity-overview.svg" alt="GitHub Activity Overview" width="97%" />
 </p>
 
 ### 🐍 Animated Contributions
