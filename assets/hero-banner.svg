@@ -100,7 +100,7 @@
     <text x="30" y="115" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">repos:</text>
     <text x="78" y="115" fill="#FBBF24" font-family="'Fira Code', Consolas, monospace" font-size="11">11 public</text>
     <text x="30" y="135" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">commits1Y:</text>
-    <text x="106" y="135" fill="#34D399" font-family="'Fira Code', Consolas, monospace" font-size="11">317 shipped</text>
+    <text x="106" y="135" fill="#34D399" font-family="'Fira Code', Consolas, monospace" font-size="11">319 shipped</text>
     <text x="18" y="156" fill="#F8FAFC" font-family="'Fira Code', Consolas, monospace" font-size="11.5">};</text>
   </g>
 </svg>
