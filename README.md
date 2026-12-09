@@ -151,13 +151,23 @@ Hi there! 👋 I'm a **Computer Science Undergraduate** at *General Sir John Kot
 ### 📇 Contact
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ravindu-wathsula-75265333a"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=00C6FF&borderColor=00C6FF" alt="LinkedIn"/></a>
-  <a href="https://github.com/RavinduWathsula"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=00C6FF&borderColor=00C6FF" alt="GitHub"/></a>
-  <a href="mailto:rvwathsula@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=00C6FF&borderColor=00C6FF" alt="Email"/></a>
+  <img src="./assets/contact-banner.svg" alt="Let's build something innovative together" width="97%" />
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ravindu-wathsula-75265333a">
+    <img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="23.5%" />
+  </a>
+  <a href="https://github.com/RavinduWathsula">
+    <img src="./assets/contact-github.svg" alt="GitHub" width="23.5%" />
+  </a>
+  <a href="mailto:rvwathsula@gmail.com">
+    <img src="./assets/contact-email.svg" alt="Email" width="23.5%" />
+  </a>
+  <a href="https://portfolio3d-ecru-rho.vercel.app">
+    <img src="./assets/contact-portfolio.svg" alt="3D Portfolio" width="23.5%" />
+  </a>
 </p>
 
-<br>
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-  <p><b>Let's build something innovative together.</b></p>
+  <img src="./assets/footer-wave.svg" alt="Ravindu Wathsula Footer" width="97%" />
 </div>

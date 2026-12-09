@@ -570,8 +570,197 @@ function generateActivityOverview({ contributions, recentRepos, totalLangBytes }
 </svg>`;
 }
 
+const CONTACT_CHANNELS = [
+  {
+    id: 'linkedin',
+    file: 'contact-linkedin.svg',
+    title: 'LinkedIn',
+    handle: '/in/ravindu-wathsula',
+    cta: 'CONNECT',
+    accentA: '#00C6FF',
+    accentB: '#0077B5',
+  },
+  {
+    id: 'github',
+    file: 'contact-github.svg',
+    title: 'GitHub',
+    handle: `@${USERNAME}`,
+    cta: 'FOLLOW',
+    accentA: '#38BDF8',
+    accentB: '#9D4EDD',
+  },
+  {
+    id: 'email',
+    file: 'contact-email.svg',
+    title: 'Email',
+    handle: 'rvwathsula@gmail.com',
+    cta: 'SEND MAIL',
+    accentA: '#9D4EDD',
+    accentB: '#EC4899',
+  },
+  {
+    id: 'portfolio',
+    file: 'contact-portfolio.svg',
+    title: '3D Portfolio',
+    handle: 'portfolio3d.vercel',
+    cta: 'LAUNCH',
+    accentA: '#00F5D4',
+    accentB: '#00C6FF',
+  },
+];
+
+function renderContactIcon(id, accent) {
+  switch (id) {
+    case 'linkedin':
+      return `
+        <rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="${accent}" stroke-width="1.8"/>
+        <circle cx="8" cy="8.5" r="1.2" fill="${accent}"/>
+        <path d="M8 11.5v5.5M12 17v-5.5M12 13.5a2.5 2.5 0 0 1 5 0V17" fill="none" stroke="${accent}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      `;
+    case 'github':
+      return `
+        <path d="M9 19c-4.3 1.4-4.3-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" fill="none" stroke="${accent}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      `;
+    case 'email':
+      return `
+        <rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="${accent}" stroke-width="1.8"/>
+        <path d="M3.8 6.5L12 13l8.2-6.5" fill="none" stroke="${accent}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      `;
+    case 'portfolio':
+    default:
+      return `
+        <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" fill="none" stroke="${accent}" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" fill="none" stroke="${accent}" stroke-width="1.6" stroke-linejoin="round"/>
+      `;
+  }
+}
+
+function generateContactBanner() {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="122" viewBox="0 0 1000 122" role="img" aria-label="Let's build something innovative together">
+  <defs>
+    <linearGradient id="cbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="cbBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C6FF"/>
+      <stop offset="50%" stop-color="#9D4EDD"/>
+      <stop offset="100%" stop-color="#00F5D4"/>
+    </linearGradient>
+    <radialGradient id="cbGlow" cx="90%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#9D4EDD" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#9D4EDD" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .cb-pulse { animation: cbPulse 2.2s ease-in-out infinite; }
+    @keyframes cbPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  </style>
+
+  <rect x="1" y="1" width="998" height="120" rx="14" fill="url(#cbBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="998" height="120" rx="14" fill="url(#cbGlow)"/>
+  <rect x="28" y="1" width="220" height="3" rx="1.5" fill="url(#cbBar)"/>
+
+  <!-- Status Pill -->
+  <g transform="translate(28, 18)">
+    <rect width="232" height="22" rx="11" fill="#0F172A" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <circle class="cb-pulse" cx="13" cy="11" r="3.5" fill="#10B981"/>
+    <text x="24" y="14.5" fill="#34D399" font-family="'Fira Code', Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">AVAILABLE FOR OPPORTUNITIES</text>
+  </g>
+
+  <text x="28" y="68" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, -apple-system, sans-serif" font-size="22" font-weight="800">Let&apos;s build something innovative together.</text>
+  <text x="28" y="94" fill="#94A3B8" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13">Open to software engineering internships, full-stack &amp; mobile collaborations, and AI/ML projects.</text>
+
+  <!-- Right Terminal Pill -->
+  <g transform="translate(716, 26)">
+    <rect width="256" height="70" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="16" y="25" fill="#64748B" font-family="'Fira Code', Consolas, monospace" font-size="10">DIRECT HANDSHAKE</text>
+    <text x="16" y="44" fill="#00C6FF" font-family="'Fira Code', Consolas, monospace" font-size="12" font-weight="600">$ connect --with ravindu</text>
+    <text x="16" y="60" fill="#9D4EDD" font-family="'Fira Code', Consolas, monospace" font-size="10.5">Colombo, LK · UTC+5:30</text>
+  </g>
+</svg>`;
+}
+
+function generateContactCard(ch) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="238" height="108" viewBox="0 0 238 108" role="img" aria-label="${esc(ch.title)} - ${esc(ch.handle)}">
+  <defs>
+    <linearGradient id="cBg-${ch.id}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="cAcc-${ch.id}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${ch.accentA}"/>
+      <stop offset="100%" stop-color="${ch.accentB}"/>
+    </linearGradient>
+    <radialGradient id="cGlow-${ch.id}" cx="85%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="${ch.accentA}" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="${ch.accentA}" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="236" height="106" rx="13" fill="url(#cBg-${ch.id})" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="236" height="106" rx="13" fill="url(#cGlow-${ch.id})"/>
+  <rect x="18" y="1" width="76" height="3" rx="1.5" fill="url(#cAcc-${ch.id})"/>
+
+  <g transform="translate(18, 18)">
+    <rect width="34" height="34" rx="9" fill="#0F172A" stroke="url(#cAcc-${ch.id})" stroke-width="1.2"/>
+    <g transform="translate(5, 5)">
+      ${renderContactIcon(ch.id, ch.accentA)}
+    </g>
+  </g>
+
+  <text x="62" y="33" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="14.5" font-weight="700">${esc(ch.title)}</text>
+  <text x="62" y="49" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="10.2">${esc(ch.handle)}</text>
+
+  <line x1="18" y1="68" x2="220" y2="68" stroke="#1E293B" stroke-width="1"/>
+  <text x="18" y="90" fill="#64748B" font-family="'Fira Code', Consolas, monospace" font-size="9.5">DIRECT LINK</text>
+  <text x="220" y="90" text-anchor="end" fill="${ch.accentA}" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.5">${esc(ch.cta)} ↗</text>
+</svg>`;
+}
+
+function generateFooterWave() {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="74" viewBox="0 0 1000 74" role="img" aria-label="Ravindu Wathsula Footer">
+  <defs>
+    <linearGradient id="fwLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C6FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00C6FF"/>
+      <stop offset="50%" stop-color="#9D4EDD"/>
+      <stop offset="75%" stop-color="#00F5D4"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fwWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C6FF" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#9D4EDD" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M0,36 C220,10 380,62 560,34 C740,6 880,50 1000,26 L1000,74 L0,74 Z" fill="url(#fwWave)"/>
+  <path d="M0,36 C220,10 380,62 560,34 C740,6 880,50 1000,26" fill="none" stroke="url(#fwLine)" stroke-width="2"/>
+  <circle cx="280" cy="34" r="3" fill="#00C6FF"/>
+  <circle cx="560" cy="34" r="3.5" fill="#9D4EDD"/>
+  <circle cx="810" cy="28" r="3" fill="#00F5D4"/>
+  <text x="500" y="61" text-anchor="middle" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="11">✨ Debugging the universe, one line of code at a time · Ravindu Wathsula</text>
+</svg>`;
+}
+
+function writeContactAssets() {
+  fs.mkdirSync(OUT_DIR, { recursive: true });
+  fs.writeFileSync(path.join(OUT_DIR, 'contact-banner.svg'), generateContactBanner(), 'utf8');
+  for (const ch of CONTACT_CHANNELS) {
+    fs.writeFileSync(path.join(OUT_DIR, ch.file), generateContactCard(ch), 'utf8');
+  }
+  fs.writeFileSync(path.join(OUT_DIR, 'footer-wave.svg'), generateFooterWave(), 'utf8');
+}
+
 async function main() {
   fs.mkdirSync(OUT_DIR, { recursive: true });
+  writeContactAssets();
+
+  if (process.argv.includes('--contact-only')) {
+    console.log(`Generated ${CONTACT_CHANNELS.length + 2} Contact & Footer SVG cards in ${OUT_DIR}`);
+    return;
+  }
 
   const [user, repos, contributions] = await Promise.all([
     ghFetch(`https://api.github.com/users/${USERNAME}`),
@@ -647,7 +836,7 @@ async function main() {
     'utf8',
   );
 
-  console.log(`Generated ${FEATURED_PROJECTS.length + 3} SVG cards in ${OUT_DIR}`);
+  console.log(`Generated ${FEATURED_PROJECTS.length + CONTACT_CHANNELS.length + 5} SVG cards in ${OUT_DIR}`);
 }
 
 main().catch((err) => {
